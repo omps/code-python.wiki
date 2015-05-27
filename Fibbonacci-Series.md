@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/494594/how-to-write-the-fibonacci-sequence-in-python
